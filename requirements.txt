@@ -1,0 +1,6 @@
+opencv-python
+scikit-learn
+tensorflow
+pillow
+PySide6
+numpy
